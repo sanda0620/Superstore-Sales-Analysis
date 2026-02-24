@@ -104,8 +104,6 @@ These KPIs simulate an executive dashboard summary.
 ---
 
 
----
-
 ## 🚀 Skills Demonstrated
 
 - Business KPI design
